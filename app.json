@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Argentochi",
+    "slug": "argentochi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#74ACDF"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#74ACDF",
+          "sounds": []
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.argentochi.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#74ACDF"
+      },
+      "package": "com.argentochi.app",
+      "permissions": ["RECEIVE_BOOT_COMPLETED", "SCHEDULE_EXACT_ALARM", "USE_EXACT_ALARM"]
+    }
+  }
+}
